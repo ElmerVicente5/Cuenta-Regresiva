@@ -1,7 +1,40 @@
+import { FaFacebookF, FaEnvelope } from "react-icons/fa";
+
 export default function Footer() {
   return (
-    <footer className="py-10 text-center text-sm bg-black text-gray-400">
-      © 2025 Convención de Innovación. Todos los derechos reservados.
+    <footer className="text-yellow-400 py-10"
+    style={{background: "linear-gradient(135deg, #001a98, #08297d, #093397, #0f58ef)" }}>
+      <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+        
+        {/* Información del evento */}
+        <div className="m-2">
+          <h3 className="text-white font-bold mb-2">XIII Convención de Ciencia y Tecnología</h3>
+          <p className="text-yellow-400">© 2025 Todos los derechos reservados.</p>
+        </div>
+
+        {/* Contacto */}
+        <div className="m-2">
+          <h3 className="text-white font-bold mb-2 flex items-center justify-center md:justify-start gap-2">
+            <FaEnvelope /> Contacto
+          </h3>
+          <p className="text-yellow-400">convencionretalhuleu2025@gmail.com</p>
+        </div>
+
+        {/* Síguenos */}
+        <div className="m-2">
+          <h3 className="text-white font-bold mb-2 flex items-center justify-center md:justify-start gap-2">
+            Síguenos
+          </h3>
+          <a
+            href="https://www.facebook.com/UMGINGREU"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-yellow-400 hover:text-blue-500 transition inline-block mt-2 m-2"
+          >
+            <FaFacebookF size={24} />
+             </a>
+        </div>
+      </div>
     </footer>
   );
 }

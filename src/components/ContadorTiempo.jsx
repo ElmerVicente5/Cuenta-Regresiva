@@ -7,7 +7,7 @@ const renderer = ({ days, hours, minutes, seconds, completed }) => {
   } else {
     return (
       <div className="flex flex-col items-center space-y-2">
-        <div className="flex space-x-4 text-yellow-400 text-xl font-mono">
+        <div className="flex space-x-4 text-yellow-400 text-xl font-mono m-4">
           <div>
             <span className="block text-4xl font-bold">{days}</span>
             <span>Días</span>
