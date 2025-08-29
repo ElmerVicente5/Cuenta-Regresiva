@@ -47,7 +47,7 @@ export default function HeroSection() {
 
           <button
             onClick={() => setModalOpen(true)}
-            className="bg-yellow-400 text-black font-bold px-6 py-3 rounded-full hover:bg-yellow-500 transition shadow-lg transform hover:scale-105"
+            className="bg-yellow-400 text-black font-bold px-6 py-3 rounded-full hover:bg-yellow-500 transition shadow-lg transform hover:scale-105 m-4"
           >
             Valida tu registro
           </button>
