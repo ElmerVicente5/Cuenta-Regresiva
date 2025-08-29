@@ -7,7 +7,7 @@
     width: 300px;
     height: 300px;
     transform-style: preserve-3d;
-    animation: animate 30s linear infinite;
+    animation: animate 60s linear infinite;
     
 }
 @keyframes animate {
@@ -37,7 +37,11 @@
     height: 100%;
     object-fit: cover;
 }
-
+@media (max-width: 768px) {
+  .box span {
+    -webkit-box-reflect: none;
+  }
+}
 section {
     overflow: hidden;
 }
