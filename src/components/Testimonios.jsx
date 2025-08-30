@@ -1,8 +1,8 @@
 export default function Testimonios() {
   const testimonios = [
-    { quote: "Una grata experiencia, se conoce y aprende de temas muy importantes para nuestra formación académica.", author: "Elmer Vicente", img: "/testimonios/elmer.png" },
-    { quote: "Conocí a líderes inspiradores.", author: "Sofía M.", img: "/testimonios/sofia.jpg" },
-    { quote: "El networking fue increíble.", author: "Laura T.", img: "/testimonios/laura.jpg" }
+    { quote: "En general, fue un evento muy enriquecedor. Lo que más me gustó es que se tomó en cuenta a todos los semestres, lo cual dio más confianza para participar.", author: "ANTHONY GÓMEZ", img: "/testimonios/elmer.png" },
+    { quote: "Sin duda, estas actividades me motivan a seguir preparándome y me recuerdan que la ingeniería es más que teoría: es innovación, trabajo en equipo y visión de futuro", author: "DANIELA VALLEJO", img: "/testimonios/sofia.jpg" },
+    { quote: "El evento estuvo a la altura, tuvo un toque diferente gracias al tema desarrollado, que resultó ser muy interesante y entretenido.", author: "BRYAN DÍAZ.", img: "/testimonios/laura.jpg" }
   ];
 
   return (
@@ -22,7 +22,7 @@ export default function Testimonios() {
                 boxShadow: "0 10px 25px rgba(0,0,0,0.3)"
               }}
             >
-              {/* Imagen del autor */}
+              {/* Imagen del autor 
               <div className="w-full h-40 overflow-hidden">
                 <img
                   src={t.img}
@@ -30,6 +30,7 @@ export default function Testimonios() {
                   className="w-full h-full object-contain transition duration-500 group-hover:opacity-90"
                 />
               </div>
+              */}
 
               {/* Contenido */}
               <div className="p-6 text-white flex flex-col justify-between">
