@@ -15,9 +15,9 @@ const CarruselFotos = () => {
     {
       year: 2023,
       images: [
-        "/images/2023/v2/conv1.jpg",
-        "/images/2023/v2/conv2.jpg",
-        "/images/2023/v2/conv3.jpg",
+        "/images/2023/v2/conv1.png",
+        "/images/2023/v2/conv2.png",
+        "/images/2023/v2/conv3.png",
       ],
     },
   ];

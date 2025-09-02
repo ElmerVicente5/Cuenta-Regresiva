@@ -5,7 +5,7 @@ import ValidaRegistroModal from "./ValidarRegistroModal";
 import { useState, useEffect } from "react";
 
 export default function HeroSection() {
-   const phoneNumber = "50247893271"; 
+   const phoneNumber = "50251924670"; 
   const message = "Hola, me gustaría obtener mi entrada para la convención.";
 
   const [modalOpen, setModalOpen] = useState(false);

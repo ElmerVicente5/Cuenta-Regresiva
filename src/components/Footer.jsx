@@ -8,7 +8,7 @@ export default function Footer() {
         
         {/* Información del evento */}
         <div className="m-2">
-          <h3 className="text-white font-bold mb-2">XIII Convención de Ciencia y Tecnología</h3>
+          <h3 className="text-white font-bold mb-2">Ingeniería en Sistemas, Centro Universitario de Retalhuleu</h3>
           <p className="text-yellow-400">© 2025 Todos los derechos reservados.</p>
         </div>
 

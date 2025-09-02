@@ -1,8 +1,8 @@
 export default function Testimonios() {
   const testimonios = [
-    { quote: "En general, fue un evento muy enriquecedor. Lo que más me gustó es que se tomó en cuenta a todos los semestres, lo cual dio más confianza para participar.", author: "ANTHONY GÓMEZ", img: "/testimonios/elmer.png" },
-    { quote: "Sin duda, estas actividades me motivan a seguir preparándome y me recuerdan que la ingeniería es más que teoría: es innovación, trabajo en equipo y visión de futuro", author: "DANIELA VALLEJO", img: "/testimonios/sofia.jpg" },
-    { quote: "El evento estuvo a la altura, tuvo un toque diferente gracias al tema desarrollado, que resultó ser muy interesante y entretenido.", author: "BRYAN DÍAZ.", img: "/testimonios/laura.jpg" }
+    { quote: "En general, fue un evento muy enriquecedor. Lo que más me gustó es que se tomó en cuenta a todos los semestres, lo cual dio más confianza para participar.", author: "Anthony Gómez", img: "/testimonios/elmer.png" },
+    { quote: "Sin duda, estas actividades me motivan a seguir preparándome y me recuerdan que la ingeniería es más que teoría: es innovación, trabajo en equipo y visión de futuro.", author: "Daniela Vallejos", img: "/testimonios/sofia.jpg" },
+    { quote: "El evento estuvo a la altura, tuvo un toque diferente gracias al tema desarrollado, que resultó ser muy interesante y entretenido.", author: "Bryan Díaz", img: "/testimonios/laura.jpg" }
   ];
 
   return (
@@ -35,7 +35,7 @@ export default function Testimonios() {
               {/* Contenido */}
               <div className="p-6 text-white flex flex-col justify-between">
                 <p className="italic text-lg mb-4">"{t.quote}"</p>
-                <p className="font-bold text-red-500 text-right mt-4">- {t.author}</p>
+                <p className="font-bold text-yellow-500 text-right mt-4">- {t.author}</p>
               </div>
             </div>
           ))}
