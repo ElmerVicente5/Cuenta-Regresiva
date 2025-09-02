@@ -20,6 +20,16 @@ const CarruselFotos = () => {
         "/images/2023/v2/conv3.png",
       ],
     },
+    {
+      year: 2019,
+      images: [
+        "/images/2019/v2/conv1.png",
+        "/images/2019/v2/conv2.png",
+        "/images/2019/v2/conv3.png",
+        "/images/2019/v2/conv4.png",
+        "/images/2019/v2/conv5.png",
+      ],
+    },
   ];
 
   const [selectedYear, setSelectedYear] = useState(galleryData[0].year);
