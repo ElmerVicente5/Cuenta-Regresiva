@@ -23,6 +23,17 @@ export default function Expositores() {
         { nombre: "Azure", icono: "/icons/azureFundamentals.png" },
         { nombre: "OSCP", icono: "/icons/OfensiveSecurityOSCP.png" }
       ]
+    },
+     {
+      perfil: '/expo/elio.png',
+      name: "Elio Roberto Cifuentes Hernández",
+      role: "Ingeniero en Sistemas, Informática y Ciencias de la Computación",
+      bio: "",
+      certificaciones: [
+        { nombre: "Fusion 360", icono: "/icons/Fusion360.png" },
+        { nombre: "Cura", icono: "/icons/Cura.webp" },
+        { nombre: "OrcaSlicer", icono: "/icons/OrcaSlicer.webp"}
+      ]
     }
   ];
 
@@ -32,11 +43,11 @@ export default function Expositores() {
         <h2 className="text-4xl font-bold text-center mb-12 text-blue-900">
           Ponentes
         </h2>
-        <div className="flex flex-wrap justify-center gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
           {speakers.map((speaker, index) => (
             <div
               key={index}
-              className="group relative rounded-xl overflow-hidden transform hover:scale-105 transition duration-500 shadow-lg hover:shadow-2xl"
+              className="group relative rounded-xl overflow-hidden transform hover:scale-105 transition duration-500 shadow-lg hover:shadow-2xl w-80"
               style={{
                 background: "linear-gradient(135deg, #001a98, #08297d, #093397, #0f58ef)",
                 boxShadow: "25px 25px 25px rgba(42, 21, 119, 0.3)"
