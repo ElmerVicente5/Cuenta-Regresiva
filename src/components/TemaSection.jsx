@@ -14,6 +14,12 @@ export default function SeccionTemas() {
               speaker: "Ing. Randi Guarcas"
             },
             {
+              title: "Protegiendo la Innovación: Estrategias de Ciberseguridad en la era Digital",
+              desc: "Explora las mejores prácticas y estrategias para proteger la innovación en un mundo digital en constante evolución.",
+              icon: "🛡️",
+              speaker: "Ing. Osmin Oliva"
+            },
+            {
               title: "Crea, imprime, innova: el universo de la impresión 3D",
               desc: "Explora las posibilidades de la impresión 3D, desde prototipos rápidos hasta producción industrial, y cómo está revolucionando la innovación.",
               icon: "🖨️",
