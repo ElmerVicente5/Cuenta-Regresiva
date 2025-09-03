@@ -15,19 +15,19 @@ const CarruselFotos = () => {
     {
       year: 2023,
       images: [
-        "/images/2023/v2/conv1.png",
-        "/images/2023/v2/conv2.png",
-        "/images/2023/v2/conv3.png",
+        "/images/2023/v2/conv1.webp",
+        "/images/2023/v2/conv2.webp",
+        "/images/2023/v2/conv3.webp",
       ],
     },
     {
       year: 2019,
       images: [
-        "/images/2019/v2/conv1.png",
-        "/images/2019/v2/conv2.png",
-        "/images/2019/v2/conv3.png",
-        "/images/2019/v2/conv4.png",
-        "/images/2019/v2/conv5.png",
+        "/images/2019/v2/conv1.webp",
+        "/images/2019/v2/conv2.webp",
+        "/images/2019/v2/conv3.webp",
+        "/images/2019/v2/conv4.webp",
+        "/images/2019/v2/conv5.webp",
       ],
     },
   ];

@@ -2,6 +2,7 @@ import CountdownTimer from "./ContadorTiempo";
 import ParticlesComponent from "./particles";
 import { FaWhatsapp } from "react-icons/fa";
 import ValidaRegistroModal from "./ValidarRegistroModal";
+
 import { useState, useEffect } from "react";
 
 export default function HeroSection() {
@@ -25,7 +26,7 @@ export default function HeroSection() {
           alt="Descripción de la imagen" 
           className="mx-auto mb-6 w-32 md:w-48 m-7"
         />
-        
+
         <div className="mt-3 inline-block font-semibold">
           Facultad de Ingeniería en Sistemas<br />Centro Universitario de Retalhuleu
         </div>
